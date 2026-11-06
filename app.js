@@ -95,6 +95,21 @@ const citations = {
   note={Best Paper Award}
 }`
   },
+  "pub-j-humanities": {
+    title: "Indianising Memories: Reviewing Intersections of Memory Studies in South Asian Partition Literature",
+    apa: "Chakraborty, S., & Yadav nee Ghosh, S. (2026). Indianising Memories: Reviewing Intersections of Memory Studies in South Asian Partition Literature. Humanities, 15(11), 158. https://doi.org/10.3390/h15110158",
+    bibtex: `@article{chakraborty2026indianising,
+  title={Indianising Memories: Reviewing Intersections of Memory Studies in South Asian Partition Literature},
+  author={Chakraborty, Shaoni and Yadav nee Ghosh, Sresha},
+  journal={Humanities},
+  volume={15},
+  number={11},
+  pages={158},
+  year={2026},
+  publisher={MDPI},
+  doi={10.3390/h15110158}
+}`
+  },
   "pub-j0": {
     title: "Gastroethnic Postmemory: Partition and Diaspora Migrant Memoirs through Bengali Foodscapes",
     apa: "Yadav, S. (2026). Gastroethnic Postmemory: Partition and Diaspora Migrant Memoirs through Bengali Foodscapes. Food Studies: An Interdisciplinary Journal, Common Ground Research Networks. https://doi.org/10.18848/2160-1933/CGP/A257",
