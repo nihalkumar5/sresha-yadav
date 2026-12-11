@@ -95,6 +95,18 @@ const citations = {
   note={Best Paper Award}
 }`
   },
+  "pub-j-train": {
+    title: "Memories of the Train from Home: Analyzing \"Train to India\" Through Affective Engagement with Memorabilia",
+    apa: "Chakraborty, S., & Yadav, S. (2026). Memories of the Train from Home: Analyzing \"Train to India\" Through Affective Engagement with Memorabilia. The International Journal of Literary Humanities, Common Ground Research Networks. https://doi.org/10.18848/2327-7912/CGP/A423",
+    bibtex: `@article{chakraborty2026memories,
+  title={Memories of the Train from Home: Analyzing "Train to India" Through Affective Engagement with Memorabilia},
+  author={Chakraborty, Shaoni and Yadav, Sresha},
+  journal={The International Journal of Literary Humanities},
+  publisher={Common Ground Research Networks},
+  year={2026},
+  doi={10.18848/2327-7912/CGP/A423}
+}`
+  },
   "pub-j-humanities": {
     title: "Indianising Memories: Reviewing Intersections of Memory Studies in South Asian Partition Literature",
     apa: "Chakraborty, S., & Yadav nee Ghosh, S. (2026). Indianising Memories: Reviewing Intersections of Memory Studies in South Asian Partition Literature. Humanities, 15(11), 158. https://doi.org/10.3390/h15110158",
